@@ -10,25 +10,27 @@ Informationspflicht gemäß § 5 E-Commerce-Gesetz (ECG), § 14 Unternehmensgese
 
 ## Medieninhaberin und Diensteanbieterin
 
-**SCAR Steuerberatung Holding GmbH**  
-Hauptplatz 11, 7400 Oberwart, Österreich
+**Roth Die Steuerberater GmbH**  
+Ruster Straße 75, 7000 Eisenstadt, Österreich
 
+Telefon: [+43 50 34 68](tel:+43503468)  
 E-Mail: [office@taxomation.at](mailto:office@taxomation.at)
 
-Taxomation ist eine Marke der SCAR Steuerberatung Holding GmbH.
+Taxomation ist eine Marke der Roth Die Steuerberater GmbH.
 
 ## Unternehmensdaten
 
 - Rechtsform: Gesellschaft mit beschränkter Haftung (GmbH)
-- Sitz: Oberwart
-- Firmenbuchnummer: FN 393418g
+- Standort: Eisenstadt
+- Firmenbuchnummer: FN 118575a
 - Firmenbuchgericht: Landesgericht Eisenstadt
-- UID-Nummer: ATU67774919
-- Geschäftszweig laut Firmenbuch: Unternehmensberatung und Steuerberatung
+- Unternehmensgegenstand: Steuerberatung, Unternehmensberatung und Wirtschaftsberatung
 
 ## Geschäftsführung
 
 - Mag. Andreas Roth, Steuerberater, Unternehmensberater
+- Mag. Christian Unger, MSc, Steuerberater, Unternehmensberater
+- Mag. Hans Roth, Wirtschaftsprüfer, Steuerberater, Unternehmensberater
 
 ## Kammer, Aufsicht und Berufsrecht
 
@@ -39,9 +41,8 @@ Taxomation ist eine Marke der SCAR Steuerberatung Holding GmbH.
 
 ## Offenlegung gemäß § 25 MedienG
 
-- Medieninhaberin: SCAR Steuerberatung Holding GmbH (Angaben siehe oben)
-- Geschäftsführer: Mag. Andreas Roth
-- Gesellschafter: Mag. Andreas Roth (100 %)
+- Medieninhaberin: Roth Die Steuerberater GmbH (Angaben siehe oben)
+- Geschäftsführung: Mag. Andreas Roth, Mag. Christian Unger, MSc, Mag. Hans Roth
 - Grundlegende Richtung: Information über das digitale Steuerberatungsangebot Taxomation.
 
 ## Haftungsausschluss

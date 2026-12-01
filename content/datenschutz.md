@@ -10,8 +10,8 @@ Diese Website ist bewusst schlicht gebaut: Sie besteht ausschließlich aus stati
 
 ## Verantwortliche
 
-SCAR Steuerberatung Holding GmbH (Marke Taxomation)  
-Hauptplatz 11, 7400 Oberwart  
+Roth Die Steuerberater GmbH (Marke Taxomation)  
+Ruster Straße 75, 7000 Eisenstadt  
 E-Mail: [office@taxomation.at](mailto:office@taxomation.at)
 
 ## Hosting und Server-Protokolle (GitHub Pages)

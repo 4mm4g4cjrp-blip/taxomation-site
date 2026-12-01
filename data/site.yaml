@@ -53,9 +53,11 @@ showContactForm: false
 contactFormAction: ""
 
 # Betreiberin (Impressum/Datenschutz/JSON-LD/Footer)
+# Firmendaten laut roth.tax (Impressum und Standort Eisenstadt, Stand 01.12.2026).
+# Standort für Taxomation: Eisenstadt (Auftrag Andreas, 01.12.2026).
 operator:
-  name: "SCAR Steuerberatung Holding GmbH"
-  street: "Hauptplatz 11"
-  zip: "7400"
-  city: "Oberwart"
-  brandLine: "Taxomation – eine Marke der SCAR Steuerberatung Holding GmbH, Oberwart"
+  name: "Roth Die Steuerberater GmbH"
+  street: "Ruster Straße 75"
+  zip: "7000"
+  city: "Eisenstadt"
+  brandLine: "Taxomation – eine Marke der Roth Die Steuerberater GmbH, Eisenstadt"
