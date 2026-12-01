@@ -24,6 +24,7 @@ Taxomation ist eine Marke der Roth Die Steuerberater GmbH.
 - Standort: Eisenstadt
 - Firmenbuchnummer: FN 118575a
 - Firmenbuchgericht: Landesgericht Eisenstadt
+- UID-Nummer: ATU 21331609
 - Unternehmensgegenstand: Steuerberatung, Unternehmensberatung und Wirtschaftsberatung
 
 ## Geschäftsführung
@@ -41,9 +42,11 @@ Taxomation ist eine Marke der Roth Die Steuerberater GmbH.
 
 ## Offenlegung gemäß § 25 MedienG
 
-- Medieninhaberin: Roth Die Steuerberater GmbH (Angaben siehe oben)
-- Geschäftsführung: Mag. Andreas Roth, Mag. Christian Unger, MSc, Mag. Hans Roth
-- Grundlegende Richtung: Information über das digitale Steuerberatungsangebot Taxomation.
+Diese Website ist ein kleines elektronisches Medium. Die Offenlegung beschränkt sich daher auf folgende Angaben:
+
+- Medieninhaberin: Roth Die Steuerberater GmbH
+- Unternehmensgegenstand: Steuerberatung, Unternehmensberatung und Wirtschaftsberatung
+- Standort: Eisenstadt
 
 ## Haftungsausschluss
 
