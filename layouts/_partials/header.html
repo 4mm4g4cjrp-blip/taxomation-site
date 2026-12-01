@@ -9,6 +9,7 @@
       <a href="{{ $h }}#ablauf">Ablauf</a>
       <a href="{{ $h }}#preise">Preise</a>
       <a href="{{ $h }}#faq">FAQ</a>
+      <a href="{{ "/news/" | relURL }}"{{ if eq .Section "news" }} aria-current="page"{{ end }}>News</a>
       <a class="btn" href="{{ $h }}#kontakt">Angebot anfragen</a>
     </nav>
     <details class="menu">
@@ -19,6 +20,7 @@
         <a href="{{ $h }}#ablauf">Ablauf</a>
         <a href="{{ $h }}#preise">Preise</a>
         <a href="{{ $h }}#faq">FAQ</a>
+        <a href="{{ "/news/" | relURL }}">News</a>
         <a class="btn" href="{{ $h }}#kontakt">Angebot anfragen</a>
       </div>
     </details>

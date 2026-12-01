@@ -1,0 +1,21 @@
+{{- /* RSS-Feed der News: /news/index.xml (nur Kurzbeschreibung, keine Entwürfe/Zukunftsdaten) */ -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Taxomation News</title>
+    <link>{{ .Permalink }}</link>
+    <description>Steuerliche Fristen, Neuerungen und Hinweise für Selbständige, freie Berufe und KMU in Österreich.</description>
+    <language>de-AT</language>
+    {{- with index .Pages 0 }}<lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
+    <atom:link href="{{ .Permalink }}index.xml" rel="self" type="application/rss+xml"/>
+    {{- range .Pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      <description>{{ .Description }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

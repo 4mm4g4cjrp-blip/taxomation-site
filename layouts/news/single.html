@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $d := hugo.Data.site -}}
+<article class="legal news-article"><div class="wrap">
+  <nav class="crumbs" aria-label="Brotkrümel"><a href="{{ "/" | relURL }}">Startseite</a><span>/</span><a href="{{ "/news/" | relURL }}">News</a><span>/</span>{{ .Title }}</nav>
+  <header class="nhead">
+    <span class="eyebrow">News · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></span>
+    <h1>{{ .Title }}</h1>
+    {{- with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  {{- with .Params.image }}
+  <figure class="ncover">
+    <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt | default "" }}" width="1200" height="675" decoding="async">
+    {{- if $.Params.imageAi }}<figcaption>Titelbild: mit KI erstellt (#KI)</figcaption>{{ end }}
+  </figure>
+  {{- end }}
+  {{- if and .Params.toc .TableOfContents }}
+  <nav class="toc" aria-label="Inhalt"><b>Inhalt</b>{{ .TableOfContents }}</nav>
+  {{- end }}
+  <div class="prose">{{ .Content }}</div>
+  {{- with .Params.downloads }}
+  <aside class="downloads" aria-labelledby="dl-h">
+    <h2 id="dl-h">Download</h2>
+    <ul>
+    {{- range . }}
+      {{- $path := path.Join "static" .file -}}
+      {{- if not (fileExists $path) }}{{ errorf "News-Download fehlt: %s (Front Matter downloads.file muss unter static/ liegen)" $path }}{{ end }}
+      {{- $size := (os.Stat $path).Size -}}
+      <li><a class="btn" href="{{ .file | relURL }}" download>{{ .title }}</a><span class="muted">{{ path.Ext .file | strings.TrimPrefix "." | upper }} · {{ div (add $size 512) 1024 }} KB</span></li>
+    {{- end }}
+    </ul>
+  </aside>
+  {{- end }}
+  <p class="disclaimer">Hinweis: Dieser Beitrag ist eine allgemeine Information und ersetzt keine individuelle Beratung. Maßgeblich ist der Stand zum Zeitpunkt der Veröffentlichung.</p>
+  <div class="nfoot">
+    <a href="{{ "/news/" | relURL }}">← Alle Beiträge</a>
+    <a href="{{ "/#kontakt" | relURL }}">Fragen? Angebot anfragen</a>
+  </div>
+</div></article>
+{{ end }}

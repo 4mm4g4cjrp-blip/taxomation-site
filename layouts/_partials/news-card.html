@@ -1,0 +1,12 @@
+{{- /* Artikelkarte für die Übersicht /news/ */ -}}
+<article class="ncard">
+  {{- with .Params.image }}
+  <div class="nimg"><img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt | default "" }}" width="1200" height="675" loading="lazy" decoding="async"></div>
+  {{- end }}
+  <div class="nbody">
+    <time class="ndate" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+    <h2 class="nt"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{- with .Description }}<p>{{ . }}</p>{{ end }}
+    <span class="nmore" aria-hidden="true">Beitrag lesen →</span>
+  </div>
+</article>

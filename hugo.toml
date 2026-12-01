@@ -4,7 +4,8 @@ baseURL = "https://taxomation.at/"
 locale = "de-AT"
 defaultContentLanguage = "de"
 title = "Taxomation"
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["taxonomy", "term"]
+timeZone = "Europe/Vienna"
 enableRobotsTXT = true
 
 [params]
@@ -18,3 +19,11 @@ enableRobotsTXT = true
 
 [minify.tdewolff.html]
   keepComments = false
+
+# News: Übersicht /news/ mit RSS-Feed (/news/index.xml); Startseite und übrige Seiten ohne Feed
+[outputs]
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[pagination]
+  pagerSize = 12

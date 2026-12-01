@@ -14,6 +14,7 @@ Neuaufbau vom 18.11.2026. **Nichts davon ist veröffentlicht** – nur lokale Vo
 | `data/leistungen.yaml` | Pakete + Preise, Einzelleistungen, Kanzleiwechsel, individuelle Leistungen, Ablauf, Säulen, FAQ Hauptseite |
 | `data/branchen.yaml` | Gruppen + alle Landingpages (Title, Meta, H1, Lead, 4 Themen, Paketempfehlung, FAQ) |
 | `content/_content.gotmpl` | erzeugt aus `branchen.yaml` automatisch eine Seite je Eintrag (`/<slug>/`) |
+| `content/news/*.md` | News-Beiträge (Anleitung: `NEWS-ANLEITUNG.md`), Bilder `static/img/news/`, Downloads `static/downloads/` |
 | `content/impressum.md`, `content/datenschutz.md` | Rechtstexte |
 | `assets/css/main.css`, `assets/js/main.js` | Design, Einblenden, Paketfinder |
 

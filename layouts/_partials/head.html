@@ -19,16 +19,26 @@
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/inter-var.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/newsreader-var.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<meta property="og:type" content="website">
+{{- $isNews := and (eq .Section "news") .IsPage }}
+<meta property="og:type" content="{{ cond $isNews "article" "website" }}">
 <meta property="og:locale" content="de_AT">
 <meta property="og:site_name" content="Taxomation">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
+{{- if and $isNews .Params.image }}
+<meta property="og:image" content="{{ .Params.image | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+{{- with .Params.imageAlt }}<meta property="og:image:alt" content="{{ . }}">{{ end }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- else }}
 <meta property="og:image" content="{{ "img/og.png" | absURL }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+{{- end }}
 <meta name="twitter:card" content="summary_large_image">
+{{- with site.GetPage "/news" }}<link rel="alternate" type="application/rss+xml" title="Taxomation News" href="{{ .RelPermalink }}index.xml">{{ end }}
 {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{ partial "jsonld.html" . }}

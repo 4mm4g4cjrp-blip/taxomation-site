@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{- $pag := .Paginate .Pages -}}
+<section class="news-index"><div class="wrap">
+  <nav class="crumbs" aria-label="Brotkrümel"><a href="{{ "/" | relURL }}">Startseite</a><span>/</span>News</nav>
+  <span class="eyebrow">News</span>
+  <h1>Neuigkeiten für Unternehmen</h1>
+  <p class="lead">Steuerliche Fristen, Neuerungen und Hinweise für Selbständige, freie Berufe und KMU in Österreich.</p>
+  {{- if $pag.Pages }}
+  <div class="ngrid">
+    {{- range $pag.Pages }}{{ partial "news-card.html" . }}{{ end }}
+  </div>
+  {{- if gt $pag.TotalPages 1 }}
+  <nav class="pager" aria-label="Seiten">
+    {{- if $pag.HasPrev }}<a href="{{ $pag.Prev.URL }}">← Neuere Beiträge</a>{{ end }}
+    <span>Seite {{ $pag.PageNumber }} von {{ $pag.TotalPages }}</span>
+    {{- if $pag.HasNext }}<a href="{{ $pag.Next.URL }}">Ältere Beiträge →</a>{{ end }}
+  </nav>
+  {{- end }}
+  {{- else }}
+  <p class="muted">Derzeit gibt es keine Beiträge.</p>
+  {{- end }}
+  <p class="rss-note"><a href="{{ .RelPermalink }}index.xml">RSS-Feed abonnieren</a></p>
+</div></section>
+{{ end }}
