@@ -38,4 +38,4 @@ Keine Cookies, keine Tracker, keine externen Fonts/CDNs, keine Stock- oder KI-Bi
 Interne offene Punkte werden außerhalb dieses Repos geführt.
 
 ## Deployment
-GitHub-Repo `taxomation-site`, GitHub Pages über Actions (`.github/workflows/hugo.yml`), Custom Domain `taxomation.at` (`static/CNAME`).
+GitHub-Repo `taxomation-site`. Auslieferung über Cloudflare Pages (Projekt `taxomation-site`, Direct Upload; Custom Domain `taxomation.at`). GitHub Pages ist abgeschaltet, der Workflow `.github/workflows/hugo.yml` deaktiviert.
