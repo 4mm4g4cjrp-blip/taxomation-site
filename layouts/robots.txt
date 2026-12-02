@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+
+# ChatGPT Search: ausdrücklich erlaubt (https://developers.openai.com/api/docs/bots)
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: {{ "sitemap.xml" | absURL }}

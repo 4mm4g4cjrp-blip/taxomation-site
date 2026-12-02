@@ -61,3 +61,10 @@ operator:
   zip: "7000"
   city: "Eisenstadt"
   brandLine: "Taxomation – eine Marke der Roth Die Steuerberater GmbH, Eisenstadt"
+  vatID: "ATU21331609"
+
+# Öffentliche Profile der Marke (JSON-LD sameAs)
+sameAs:
+  - "https://www.linkedin.com/company/taxomation/"
+  - "https://www.facebook.com/taxomation"
+  - "https://www.instagram.com/taxomation/"

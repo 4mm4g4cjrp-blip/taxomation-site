@@ -1,0 +1,26 @@
+# Taxomation
+
+> Digitale Steuerberatung für Unternehmen in Österreich, Sitz Eisenstadt. Automatisierte Belegverarbeitung, Prüfung durch Mitarbeiter:innen. Keine privaten Arbeitnehmerveranlagungen.
+
+Base URL: https://taxomation.at/
+
+Taxomation richtet sich an Einzelunternehmer:innen, freie Berufe, Gründer:innen, GmbHs sowie Handels- und Handwerksbetriebe in ganz Österreich. Auftrag, Identifizierung, Belegübermittlung und Besprechungen laufen digital, auf Wunsch per Videocall. Jede Abgabe wird von Mitarbeiter:innen geprüft, bevor sie an das Finanzamt geht. Auf Anfragen antworten wir binnen 1 Werktag.
+
+Aktuelle Pakete, Fixpreise und der Paketfinder stehen auf der Startseite. Preise sind netto zuzüglich Umsatzsteuer; „Ab“-Preise gelten für einen typischen Standardumfang.
+
+## Seiten
+
+- [Startseite](https://taxomation.at/): Leistungen, Pakete, Paketfinder, Ablauf und FAQ
+- [News](https://taxomation.at/news/): Hinweise und Checklisten
+- [Impressum](https://taxomation.at/impressum/): rechtliche Angaben zur Betreiberin
+- [Datenschutz](https://taxomation.at/datenschutz/): Informationen zur Datenverarbeitung
+- [Sitemap](https://taxomation.at/sitemap.xml): vollständige Liste der öffentlichen Seiten
+
+## Pakete
+
+Die vier Standardpakete (Start, EPU, Bilanz, Lohn digital) und Einzelleistungen sind auf der Startseite unter [Preise](https://taxomation.at/#preise) beschrieben. Der [Paketfinder](https://taxomation.at/#paketfinder) gibt nach drei Fragen eine Empfehlung; es werden dabei keine Daten gespeichert.
+
+## Kontakt
+
+- E-Mail: office@taxomation.at
+- Website: https://taxomation.at/

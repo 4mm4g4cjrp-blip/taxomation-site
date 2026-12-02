@@ -2,7 +2,7 @@
 {{- $L := hugo.Data.leistungen -}}
 {{- $orgId := print site.BaseURL "#organization" -}}
 {{- $org := dict
-  "@type" "ProfessionalService"
+  "@type" (slice "ProfessionalService" "AccountingService")
   "@id" $orgId
   "name" "Taxomation"
   "legalName" $d.operator.name
@@ -15,7 +15,18 @@
   "address" (dict "@type" "PostalAddress" "streetAddress" $d.operator.street "postalCode" $d.operator.zip "addressLocality" $d.operator.city "addressCountry" "AT")
   "knowsLanguage" "de-AT"
 -}}
+{{- with $d.operator.vatID }}{{ $org = merge $org (dict "vatID" .) }}{{ end -}}
+{{- with $d.sameAs }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
 {{- if and $d.showPhone $d.phone }}{{ $org = merge $org (dict "telephone" $d.phoneHref) }}{{ end -}}
+{{- if and .IsHome $L.pakete -}}
+  {{- $offers := slice -}}
+  {{- range $L.pakete -}}
+    {{- $desc := .tagline -}}
+    {{- with .for }}{{ $desc = printf "%s. %s" $desc . }}{{ end -}}
+    {{- $offers = $offers | append (dict "@type" "Offer" "name" .name "description" $desc "url" (print site.BaseURL "#preise") "offeredBy" (dict "@id" $orgId)) -}}
+  {{- end -}}
+  {{- $org = merge $org (dict "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" "Pakete" "url" (print site.BaseURL "#preise") "itemListElement" $offers)) -}}
+{{- end -}}
 {{- $graph := slice $org -}}
 {{- if .IsHome -}}
   {{- $faq := slice -}}
