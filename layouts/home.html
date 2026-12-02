@@ -115,9 +115,19 @@
             <label><input type="radio" name="ma" value="viele"><span>mehr als 10</span></label>
           </div>
         </fieldset>
+        <fieldset><legend>3. Wie hoch ist Ihr Jahresumsatz (ca.)?</legend>
+          <div class="opts">
+            <label><input type="radio" name="um" value="bis35000"><span>bis 35.000 €</span></label>
+            <label><input type="radio" name="um" value="35000-100000"><span>35.000–100.000 €</span></label>
+            <label><input type="radio" name="um" value="100000-250000"><span>100.000–250.000 €</span></label>
+            <label><input type="radio" name="um" value="250000-700000"><span>250.000–700.000 €</span></label>
+            <label><input type="radio" name="um" value="700000-1mio"><span>700.000–1 Mio. €</span></label>
+            <label><input type="radio" name="um" value="ueber1mio"><span>über 1 Mio. €</span></label>
+          </div>
+        </fieldset>
         <div class="result" id="finder-result" aria-live="polite"><span>Bitte wählen Sie je eine Antwort.</span></div>
       </form>
-      {{- $fd := dict "_email" $d.contactEmail "_body" "Guten Tag,\n\nich interessiere mich für ein Angebot.\n\nBranche/Tätigkeit:\nRechtsform:\nBelege pro Monat (ca.):\nDienstnehmer:innen:\n\nVielen Dank!" -}}
+      {{- $fd := dict "_email" $d.contactEmail -}}
       {{- range $L.pakete }}{{ $pr := cond (and $d.showPrices (ne .price "")) (printf "ab %s %s" .price .unit) "Preis auf Anfrage" }}{{ $fd = merge $fd (dict .key (dict "name" .name "price" $pr)) }}{{ end }}
       <script type="application/json" id="finder-data">{{ $fd | jsonify | safeJS }}</script>
     </div>

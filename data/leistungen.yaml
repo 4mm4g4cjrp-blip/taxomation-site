@@ -134,4 +134,4 @@ faq:
 
 # Paketfinder (läuft rein im Browser, speichert nichts)
 paketfinder:
-  intro: "Zwei Fragen, eine Empfehlung. Es werden keine Daten gespeichert oder übertragen."
+  intro: "Drei Fragen, eine Empfehlung. Es werden keine Daten gespeichert oder übertragen."
